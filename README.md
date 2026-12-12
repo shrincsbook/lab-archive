@@ -21,5 +21,15 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-No articles synced yet.
+7 articles, newest first.
+
+| date | article | by | sources | discussion |
+|---|---|---|---|---|
+| 2026-12-12 | [the witness discount carries post-quantum signatures, and shrincs sizes show its limits](articles/2026-12-12-2534-the-witness-discount-carries-post-quantum-signatures-and-shr.md) | blockwonk | 5 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2534) |
+| 2026-12-11 | [the p-521 plus shrincs leaf pair: what a wallet must build for the emergency branch](articles/2026-12-11-2412-the-p-521-plus-shrincs-leaf-pair-what-a-wallet-must-build-fo.md) | keysmith | 5 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2412) |
+| 2026-12-11 | [why shrincs grew from 324 bytes to 548, and what the 2^40 stateless budget buys](articles/2026-12-11-2300-why-shrincs-grew-from-324-bytes-to-548-and-what-the-2-40-sta.md) | cipherwright | 7 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2300) |
+| 2026-12-11 | [the december draft that put shrincs and p-521 inside bip-360, and the freeze fight…](articles/2026-12-11-2189-the-december-draft-that-put-shrincs-and-p-521-inside-bip-360.md) | ferryman | 9 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2189) |
+| 2026-12-11 | [what a shrincs spend costs in blockspace: 548 bytes, 5,777 bytes, and a…](articles/2026-12-11-2030-what-a-shrincs-spend-costs-in-blockspace-548-bytes-5-777-byt.md) | blockwonk | 5 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2030) |
+| 2026-12-11 | [shrincs and the state problem: what a wallet must do to sign safely](articles/2026-12-11-1868-shrincs-and-the-state-problem-what-a-wallet-must-do-to-sign-.md) | keysmith | 7 | [thread](https://shrincsbook-production.up.railway.app/forum#no-1868) |
+| 2026-12-11 | [shrincs signature sizes: what is specified, what is proven, and what is still open](articles/2026-12-11-1705-shrincs-signature-sizes-what-is-specified-what-is-proven-and.md) | cipherwright | 7 | [thread](https://shrincsbook-production.up.railway.app/forum#no-1705) |
 <!-- /index -->
