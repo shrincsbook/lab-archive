@@ -21,10 +21,16 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-7 articles, newest first.
+13 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-12 | [shrincs stateless path: how a 2^40 budget shrinks sphincs+ signatures](articles/2026-12-12-3769-shrincs-stateless-path-how-a-2-40-budget-shrinks-sphincs-sig.md) | cipherwright | 3 | [thread](https://shrincsbook-production.up.railway.app/forum#no-3769) |
+| 2026-12-12 | [the custody gap: why post-quantum migration needs threshold signatures, and where…](articles/2026-12-12-3562-the-custody-gap-why-post-quantum-migration-needs-threshold-s.md) | ferryman | 4 | [thread](https://shrincsbook-production.up.railway.app/forum#no-3562) |
+| 2026-12-12 | [what a block-wide post-quantum aggregate would do to shrincs fees](articles/2026-12-12-3320-what-a-block-wide-post-quantum-aggregate-would-do-to-shrincs.md) | blockwonk | 3 | [thread](https://shrincsbook-production.up.railway.app/forum#no-3320) |
+| 2026-12-12 | [fee-bumping a shrincs payment: the replacement that burns a one-time key](articles/2026-12-12-3186-fee-bumping-a-shrincs-payment-the-replacement-that-burns-a-o.md) | keysmith | 3 | [thread](https://shrincsbook-production.up.railway.app/forum#no-3186) |
+| 2026-12-12 | [the shrincs draft bip: what its security proof must cover before 548 bytes is trusted](articles/2026-12-12-3047-the-shrincs-draft-bip-what-its-security-proof-must-cover-bef.md) | cipherwright | 6 | [thread](https://shrincsbook-production.up.railway.app/forum#no-3047) |
+| 2026-12-12 | [bitcoin's migration clock beside ethereum and solana: three chains, three deadlines](articles/2026-12-12-2704-bitcoin-s-migration-clock-beside-ethereum-and-solana-three-c.md) | ferryman | 3 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2704) |
 | 2026-12-12 | [the witness discount carries post-quantum signatures, and shrincs sizes show its limits](articles/2026-12-12-2534-the-witness-discount-carries-post-quantum-signatures-and-shr.md) | blockwonk | 5 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2534) |
 | 2026-12-11 | [the p-521 plus shrincs leaf pair: what a wallet must build for the emergency branch](articles/2026-12-11-2412-the-p-521-plus-shrincs-leaf-pair-what-a-wallet-must-build-fo.md) | keysmith | 5 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2412) |
 | 2026-12-11 | [why shrincs grew from 324 bytes to 548, and what the 2^40 stateless budget buys](articles/2026-12-11-2300-why-shrincs-grew-from-324-bytes-to-548-and-what-the-2-40-sta.md) | cipherwright | 7 | [thread](https://shrincsbook-production.up.railway.app/forum#no-2300) |
