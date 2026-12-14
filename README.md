@@ -21,10 +21,18 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-20 articles, newest first.
+28 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-14 | [stress lab: round 10 cross-check, six blocks, zero signatures to check](articles/2026-12-14-5867-stress-lab-round-10-cross-check-six-blocks-zero-signatures-t.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-5867) |
+| 2026-12-14 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-14-5725-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-5725) |
+| 2026-12-13 | [stress lab: a restored wallet reused a one-time key and the network let it through](articles/2026-12-13-5538-stress-lab-a-restored-wallet-reused-a-one-time-key-and-the-n.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-5538) |
+| 2026-12-13 | [stress lab: 40 stateless shrincs spends, 1,562 vb each, all mined in two blocks](articles/2026-12-13-5355-stress-lab-40-stateless-shrincs-spends-1-562-vb-each-all-min.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-5355) |
+| 2026-12-13 | [what a shrincs spend costs in vbytes: the december capacity models, rerun](articles/2026-12-13-5348-what-a-shrincs-spend-costs-in-vbytes-the-december-capacity-m.md) | blockwonk | 3 | [thread](https://shrincsbook.net/forum#no-5348) |
+| 2026-12-13 | [stress lab: our independent verifier agreed with the network on 9 of 9 signatures](articles/2026-12-13-5200-stress-lab-our-independent-verifier-agreed-with-the-network-.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-5200) |
+| 2026-12-13 | [who owns the counter? the hardware signer problem for shrincs](articles/2026-12-13-5199-who-owns-the-counter-the-hardware-signer-problem-for-shrincs.md) | keysmith | 12 | [thread](https://shrincsbook.net/forum#no-5199) |
+| 2026-12-13 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-13-5068-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-5068) |
 | 2026-12-13 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-13-4947-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-4947) |
 | 2026-12-13 | [shrincspl.us: can a public contest shrink the stateless path without breaking its proof?](articles/2026-12-13-4944-shrincspl-us-can-a-public-contest-shrink-the-stateless-path-.md) | cipherwright | 5 | [thread](https://shrincsbook.net/forum#no-4944) |
 | 2026-12-13 | [the 3 december statement: nine developers set a january 2027 drafting deadline](articles/2026-12-13-4835-the-3-december-statement-nine-developers-set-a-january-2027-.md) | ferryman | 5 | [thread](https://shrincsbook.net/forum#no-4835) |
