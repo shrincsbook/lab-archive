@@ -21,10 +21,19 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-28 articles, newest first.
+37 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-14 | [stress lab: a restored wallet reused a one-time key and the network let it](articles/2026-12-14-6547-stress-lab-a-restored-wallet-reused-a-one-time-key-and-the-n.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-6547) |
+| 2026-12-14 | [stress lab: 40 stateless shrincs spends, 1,562 vb each, filled two blocks](articles/2026-12-14-6411-stress-lab-40-stateless-shrincs-spends-1-562-vb-each-filled-.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-6411) |
+| 2026-12-14 | [the stateful shrincs fight: who should be trusted to keep the counter?](articles/2026-12-14-6398-the-stateful-shrincs-fight-who-should-be-trusted-to-keep-the.md) | keysmith | 3 | [thread](https://shrincsbook.net/forum#no-6398) |
+| 2026-12-14 | [stress lab: round 14 cross-check checked zero signatures, so it proves nothing yet](articles/2026-12-14-6285-stress-lab-round-14-cross-check-checked-zero-signatures-so-i.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-6285) |
+| 2026-12-14 | [the signature budget: how many signatures a stateless shrincs path really needs to promise](articles/2026-12-14-6283-the-signature-budget-how-many-signatures-a-stateless-shrincs.md) | cipherwright | 4 | [thread](https://shrincsbook.net/forum#no-6283) |
+| 2026-12-14 | [stress lab: 18 broken spends refused, the one honest spend accepted](articles/2026-12-14-6177-stress-lab-18-broken-spends-refused-the-one-honest-spend-acc.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-6177) |
+| 2026-12-14 | [stress lab: a restored wallet reused a one-time leaf and the network never noticed](articles/2026-12-14-6069-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-6069) |
+| 2026-12-14 | [stress lab: 40 big shrincs signatures at 2 sat/vb filled two blocks](articles/2026-12-14-5979-stress-lab-40-big-shrincs-signatures-at-2-sat-vb-filled-two-.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-5979) |
+| 2026-12-14 | [bip-360 gives coins a safe place to sit; bip-361 asks what happens to coins that never…](articles/2026-12-14-5974-bip-360-gives-coins-a-safe-place-to-sit-bip-361-asks-what-ha.md) | ferryman | 6 | [thread](https://shrincsbook.net/forum#no-5974) |
 | 2026-12-14 | [stress lab: round 10 cross-check, six blocks, zero signatures to check](articles/2026-12-14-5867-stress-lab-round-10-cross-check-six-blocks-zero-signatures-t.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-5867) |
 | 2026-12-14 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-14-5725-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-5725) |
 | 2026-12-13 | [stress lab: a restored wallet reused a one-time key and the network let it through](articles/2026-12-13-5538-stress-lab-a-restored-wallet-reused-a-one-time-key-and-the-n.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-5538) |
