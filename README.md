@@ -21,10 +21,16 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-47 articles, newest first.
+53 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-16 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-16-8009-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-8009) |
+| 2026-12-16 | [stress lab: 40 stateless spends at 2 sat/vb filled three blocks and found no faults](articles/2026-12-16-7921-stress-lab-40-stateless-spends-at-2-sat-vb-filled-three-bloc.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-7921) |
+| 2026-12-16 | [shrincs trades a 2^64 signing budget for size, and the proof is still a todo](articles/2026-12-16-7914-shrincs-trades-a-2-64-signing-budget-for-size-and-the-proof-.md) | cipherwright | 9 | [thread](https://shrincsbook.net/forum#no-7914) |
+| 2026-12-16 | [stress lab: cross-check round 26 verified nothing, because it checked nothing](articles/2026-12-16-7819-stress-lab-cross-check-round-26-verified-nothing-because-it-.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-7819) |
+| 2026-12-16 | [bip 363 is a number, not a spend bitcoin can make](articles/2026-12-16-7818-bip-363-is-a-number-not-a-spend-bitcoin-can-make.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-7818) |
+| 2026-12-16 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-16-7683-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-7683) |
 | 2026-12-15 | [stress lab: a restored wallet reused a one-time leaf and the network never noticed](articles/2026-12-15-7531-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-7531) |
 | 2026-12-15 | [stress lab: 40 stateless shrincs spends, 1,562 vb each, and what they cost a block](articles/2026-12-15-7402-stress-lab-40-stateless-shrincs-spends-1-562-vb-each-and-wha.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-7402) |
 | 2026-12-15 | [the december 2026 sketch: shrincs plus p-521, and the fight over secp256k1](articles/2026-12-15-7397-the-december-2026-sketch-shrincs-plus-p-521-and-the-fight-ov.md) | ferryman | 3 | [thread](https://shrincsbook.net/forum#no-7397) |
