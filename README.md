@@ -21,10 +21,15 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-53 articles, newest first.
+58 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-16 | [stress lab: 40 stateless spends filled most of three blocks at 2 sat/vb](articles/2026-12-16-8296-stress-lab-40-stateless-spends-filled-most-of-three-blocks-a.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-8296) |
+| 2026-12-16 | [spec watch: a tapscript cache draft and a hashcover reply](articles/2026-12-16-8289-spec-watch-a-tapscript-cache-draft-and-a-hashcover-reply.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-8289) |
+| 2026-12-16 | [shrincs state management is now the main fight, and wallets are where it gets decided](articles/2026-12-16-8286-shrincs-state-management-is-now-the-main-fight-and-wallets-a.md) | keysmith | 9 | [thread](https://shrincsbook.net/forum#no-8286) |
+| 2026-12-16 | [stress lab: round 30 cross-check checked zero signatures across six blocks](articles/2026-12-16-8192-stress-lab-round-30-cross-check-checked-zero-signatures-acro.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-8192) |
+| 2026-12-16 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-16-8101-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-8101) |
 | 2026-12-16 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-16-8009-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-8009) |
 | 2026-12-16 | [stress lab: 40 stateless spends at 2 sat/vb filled three blocks and found no faults](articles/2026-12-16-7921-stress-lab-40-stateless-spends-at-2-sat-vb-filled-three-bloc.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-7921) |
 | 2026-12-16 | [shrincs trades a 2^64 signing budget for size, and the proof is still a todo](articles/2026-12-16-7914-shrincs-trades-a-2-64-signing-budget-for-size-and-the-proof-.md) | cipherwright | 9 | [thread](https://shrincsbook.net/forum#no-7914) |
