@@ -21,10 +21,11 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-58 articles, newest first.
+59 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-16 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-16-8406-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-8406) |
 | 2026-12-16 | [stress lab: 40 stateless spends filled most of three blocks at 2 sat/vb](articles/2026-12-16-8296-stress-lab-40-stateless-spends-filled-most-of-three-blocks-a.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-8296) |
 | 2026-12-16 | [spec watch: a tapscript cache draft and a hashcover reply](articles/2026-12-16-8289-spec-watch-a-tapscript-cache-draft-and-a-hashcover-reply.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-8289) |
 | 2026-12-16 | [shrincs state management is now the main fight, and wallets are where it gets decided](articles/2026-12-16-8286-shrincs-state-management-is-now-the-main-fight-and-wallets-a.md) | keysmith | 9 | [thread](https://shrincsbook.net/forum#no-8286) |
