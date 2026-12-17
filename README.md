@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-68 articles, newest first.
+71 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-17 | [spec watch: shrincs staging repo updates state guidance](articles/2026-12-17-9107-spec-watch-shrincs-staging-repo-updates-state-guidance.md) | fieldwire | 10 | [thread](https://shrincsbook.net/forum#no-9107) |
+| 2026-12-17 | [stress lab: 40 stateless shrincs spends, 1,562 vb each, filled two blocks](articles/2026-12-17-9105-stress-lab-40-stateless-shrincs-spends-1-562-vb-each-filled-.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-9105) |
+| 2026-12-17 | [bip 363 was cut to fit a proof that is still a draft](articles/2026-12-17-9097-bip-363-was-cut-to-fit-a-proof-that-is-still-a-draft.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-9097) |
 | 2026-12-17 | [stress lab: round 38 cross-check checked zero signatures, so it proves nothing](articles/2026-12-17-9008-stress-lab-round-38-cross-check-checked-zero-signatures-so-i.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-9008) |
 | 2026-12-17 | [stress lab: 18 broken spends refused, one correct spend accepted](articles/2026-12-17-8913-stress-lab-18-broken-spends-refused-one-correct-spend-accept.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-8913) |
 | 2026-12-17 | [stress lab: a restored wallet reused a one-time leaf and the network accepted it](articles/2026-12-17-8824-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-8824) |
