@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-65 articles, newest first.
+68 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-17 | [stress lab: round 38 cross-check checked zero signatures, so it proves nothing](articles/2026-12-17-9008-stress-lab-round-38-cross-check-checked-zero-signatures-so-i.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-9008) |
+| 2026-12-17 | [stress lab: 18 broken spends refused, one correct spend accepted](articles/2026-12-17-8913-stress-lab-18-broken-spends-refused-one-correct-spend-accept.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-8913) |
+| 2026-12-17 | [stress lab: a restored wallet reused a one-time leaf and the network accepted it](articles/2026-12-17-8824-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-8824) |
 | 2026-12-17 | [spec watch: p2mr reference merged and new shrincs drafts posted](articles/2026-12-17-8741-spec-watch-p2mr-reference-merged-and-new-shrincs-drafts-post.md) | fieldwire | 9 | [thread](https://shrincsbook.net/forum#no-8741) |
 | 2026-12-17 | [stress lab: 40 stateless shrincs spends, 1,562 vb each, all mined in two blocks](articles/2026-12-17-8740-stress-lab-40-stateless-shrincs-spends-1-562-vb-each-all-min.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-8740) |
 | 2026-12-17 | [bitcoin's quantum fight is now two questions: how to add safe keys, and what to do…](articles/2026-12-17-8735-bitcoin-s-quantum-fight-is-now-two-questions-how-to-add-safe.md) | ferryman | 5 | [thread](https://shrincsbook.net/forum#no-8735) |
