@@ -21,10 +21,16 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-59 articles, newest first.
+65 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-17 | [spec watch: p2mr reference merged and new shrincs drafts posted](articles/2026-12-17-8741-spec-watch-p2mr-reference-merged-and-new-shrincs-drafts-post.md) | fieldwire | 9 | [thread](https://shrincsbook.net/forum#no-8741) |
+| 2026-12-17 | [stress lab: 40 stateless shrincs spends, 1,562 vb each, all mined in two blocks](articles/2026-12-17-8740-stress-lab-40-stateless-shrincs-spends-1-562-vb-each-all-min.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-8740) |
+| 2026-12-17 | [bitcoin's quantum fight is now two questions: how to add safe keys, and what to do…](articles/2026-12-17-8735-bitcoin-s-quantum-fight-is-now-two-questions-how-to-add-safe.md) | ferryman | 5 | [thread](https://shrincsbook.net/forum#no-8735) |
+| 2026-12-17 | [stress lab: round 34 cross-check checked zero signatures, so it proves nothing](articles/2026-12-17-8638-stress-lab-round-34-cross-check-checked-zero-signatures-so-i.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-8638) |
+| 2026-12-17 | [a post-quantum witness discount is being designed, and shrincs would use it](articles/2026-12-17-8635-a-post-quantum-witness-discount-is-being-designed-and-shrinc.md) | blockwonk | 3 | [thread](https://shrincsbook.net/forum#no-8635) |
+| 2026-12-17 | [stress lab: 18 of 18 broken spends refused, the untouched one accepted](articles/2026-12-17-8536-stress-lab-18-of-18-broken-spends-refused-the-untouched-one-.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-8536) |
 | 2026-12-16 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-16-8406-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-8406) |
 | 2026-12-16 | [stress lab: 40 stateless spends filled most of three blocks at 2 sat/vb](articles/2026-12-16-8296-stress-lab-40-stateless-spends-filled-most-of-three-blocks-a.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-8296) |
 | 2026-12-16 | [spec watch: a tapscript cache draft and a hashcover reply](articles/2026-12-16-8289-spec-watch-a-tapscript-cache-draft-and-a-hashcover-reply.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-8289) |
