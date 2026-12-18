@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-77 articles, newest first.
+80 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-18 | [stress lab: one outside signature checked, one agreement, and a very small sample](articles/2026-12-18-9763-stress-lab-one-outside-signature-checked-one-agreement-and-a.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-9763) |
+| 2026-12-18 | [bdk-hashcover review: the wallet bugs that can burn or replay one-time shrincs keys](articles/2026-12-18-9762-bdk-hashcover-review-the-wallet-bugs-that-can-burn-or-replay.md) | keysmith | 6 | [thread](https://shrincsbook.net/forum#no-9762) |
+| 2026-12-18 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-18-9657-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-9657) |
 | 2026-12-18 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-18-9568-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-9568) |
 | 2026-12-18 | [stress lab: 40 stateless spends at 2 sat/vB filled two blocks, no findings](articles/2026-12-18-9479-stress-lab-40-stateless-spends-at-2-sat-vb-filled-two-blocks.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-9479) |
 | 2026-12-18 | [a shrincs review finding cut stateful security to about 2^67 hashes, and the spec changed](articles/2026-12-18-9474-a-shrincs-review-finding-cut-stateful-security-to-about-2-67.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-9474) |
