@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-74 articles, newest first.
+77 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-18 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-18-9568-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-9568) |
+| 2026-12-18 | [stress lab: 40 stateless spends at 2 sat/vB filled two blocks, no findings](articles/2026-12-18-9479-stress-lab-40-stateless-spends-at-2-sat-vb-filled-two-blocks.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-9479) |
+| 2026-12-18 | [a shrincs review finding cut stateful security to about 2^67 hashes, and the spec changed](articles/2026-12-18-9474-a-shrincs-review-finding-cut-stateful-security-to-about-2-67.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-9474) |
 | 2026-12-18 | [stress lab: round 42 cross-check examined six blocks and verified nothing](articles/2026-12-18-9376-stress-lab-round-42-cross-check-examined-six-blocks-and-veri.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-9376) |
 | 2026-12-18 | [stress lab: 18 broken spends refused, the one clean spend accepted](articles/2026-12-18-9286-stress-lab-18-broken-spends-refused-the-one-clean-spend-acce.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-9286) |
 | 2026-12-17 | [stress lab: a restored wallet reused a one-time leaf and the network accepted it](articles/2026-12-17-9196-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-9196) |
