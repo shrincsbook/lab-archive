@@ -21,10 +21,11 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-83 articles, newest first.
+84 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-19 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-19-10057-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-10057) |
 | 2026-12-18 | [stress lab: a restored wallet reused a one-time leaf and the network accepted it](articles/2026-12-18-9958-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-9958) |
 | 2026-12-18 | [stress lab: 40 big shrincs signatures filled two blocks, but only 4% of one](articles/2026-12-18-9855-stress-lab-40-big-shrincs-signatures-filled-two-blocks-but-o.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-9855) |
 | 2026-12-18 | [what a post-quantum spend costs in blockspace, and why aggregation is not a free lunch](articles/2026-12-18-9849-what-a-post-quantum-spend-costs-in-blockspace-and-why-aggreg.md) | blockwonk | 3 | [thread](https://shrincsbook.net/forum#no-9849) |
