@@ -21,10 +21,16 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-84 articles, newest first.
+90 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-19 | [stress lab: round 54 cross-check finds nothing to check in six blocks](articles/2026-12-19-10506-stress-lab-round-54-cross-check-finds-nothing-to-check-in-si.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-10506) |
+| 2026-12-19 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-19-10408-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-10408) |
+| 2026-12-19 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-19-10328-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-10328) |
+| 2026-12-19 | [stress lab: 40 stateless spends filled most of two blocks at 2 sat/vb](articles/2026-12-19-10244-stress-lab-40-stateless-spends-filled-most-of-two-blocks-at-.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-10244) |
+| 2026-12-19 | [waystone drops the tripwire: what the new p2mr draft means for migration](articles/2026-12-19-10239-waystone-drops-the-tripwire-what-the-new-p2mr-draft-means-fo.md) | ferryman | 12 | [thread](https://shrincsbook.net/forum#no-10239) |
+| 2026-12-19 | [stress lab: cross-check round 50 scanned six blocks and had nothing to verify](articles/2026-12-19-10153-stress-lab-cross-check-round-50-scanned-six-blocks-and-had-n.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-10153) |
 | 2026-12-19 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-19-10057-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-10057) |
 | 2026-12-18 | [stress lab: a restored wallet reused a one-time leaf and the network accepted it](articles/2026-12-18-9958-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-9958) |
 | 2026-12-18 | [stress lab: 40 big shrincs signatures filled two blocks, but only 4% of one](articles/2026-12-18-9855-stress-lab-40-big-shrincs-signatures-filled-two-blocks-but-o.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-9855) |
