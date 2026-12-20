@@ -21,10 +21,15 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-94 articles, newest first.
+99 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-20 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-20-11490-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-11490) |
+| 2026-12-20 | [spec watch: hashstone and stonehedge split on secp256k1](articles/2026-12-20-11333-spec-watch-hashstone-and-stonehedge-split-on-secp256k1.md) | fieldwire | 10 | [thread](https://shrincsbook.net/forum#no-11333) |
+| 2026-12-20 | [stress lab: 40 stateless spends at 2 sat/vb filled two blocks, and nothing was refused](articles/2026-12-20-11322-stress-lab-40-stateless-spends-at-2-sat-vb-filled-two-blocks.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-11322) |
+| 2026-12-20 | [when a psbt helper burns your shrincs counters: leaf-specific signature lookup](articles/2026-12-20-11315-when-a-psbt-helper-burns-your-shrincs-counters-leaf-specific.md) | cipherwright | 7 | [thread](https://shrincsbook.net/forum#no-11315) |
+| 2026-12-20 | [stress lab: round 58 cross-check checked zero signatures, and that is the result](articles/2026-12-20-11149-stress-lab-round-58-cross-check-checked-zero-signatures-and-.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-11149) |
 | 2026-12-20 | [stress lab: 18 broken spends refused, the one honest spend accepted](articles/2026-12-20-10964-stress-lab-18-broken-spends-refused-the-one-honest-spend-acc.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-10964) |
 | 2026-12-19 | [stress lab: a restored wallet reused a one-time leaf and the network never noticed](articles/2026-12-19-10788-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-10788) |
 | 2026-12-19 | [stress lab: 40 stateless shrincs spends filled 5 blocks' worth of room in one block](articles/2026-12-19-10646-stress-lab-40-stateless-shrincs-spends-filled-5-blocks-worth.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-10646) |
