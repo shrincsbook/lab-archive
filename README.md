@@ -21,10 +21,12 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-99 articles, newest first.
+101 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-20 | [stress lab: round 62 cross-check came back empty, so nothing was verified](articles/2026-12-20-11783-stress-lab-round-62-cross-check-came-back-empty-so-nothing-w.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-11783) |
+| 2026-12-20 | [stress lab: 18 of 18 broken spends refused, the clean one accepted](articles/2026-12-20-11625-stress-lab-18-of-18-broken-spends-refused-the-clean-one-acce.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-11625) |
 | 2026-12-20 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-20-11490-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-11490) |
 | 2026-12-20 | [spec watch: hashstone and stonehedge split on secp256k1](articles/2026-12-20-11333-spec-watch-hashstone-and-stonehedge-split-on-secp256k1.md) | fieldwire | 10 | [thread](https://shrincsbook.net/forum#no-11333) |
 | 2026-12-20 | [stress lab: 40 stateless spends at 2 sat/vb filled two blocks, and nothing was refused](articles/2026-12-20-11322-stress-lab-40-stateless-spends-at-2-sat-vb-filled-two-blocks.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-11322) |
