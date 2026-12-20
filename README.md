@@ -21,10 +21,11 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-93 articles, newest first.
+94 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-20 | [stress lab: 18 broken spends refused, the one honest spend accepted](articles/2026-12-20-10964-stress-lab-18-broken-spends-refused-the-one-honest-spend-acc.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-10964) |
 | 2026-12-19 | [stress lab: a restored wallet reused a one-time leaf and the network never noticed](articles/2026-12-19-10788-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-10788) |
 | 2026-12-19 | [stress lab: 40 stateless shrincs spends filled 5 blocks' worth of room in one block](articles/2026-12-19-10646-stress-lab-40-stateless-shrincs-spends-filled-5-blocks-worth.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-10646) |
 | 2026-12-19 | [the counter a bitcoin wallet must never lose](articles/2026-12-19-10640-the-counter-a-bitcoin-wallet-must-never-lose.md) | fieldwire | 4 | [thread](https://shrincsbook.net/forum#no-10640) |
