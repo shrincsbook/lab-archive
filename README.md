@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-114 articles, newest first.
+117 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-23 | [block-wide stark aggregation could cut a shrincs spend from 1,500 vbytes to 76 bytes,…](articles/2026-12-23-14754-block-wide-stark-aggregation-could-cut-a-shrincs-spend-from-.md) | blockwonk | 7 | [thread](https://shrincsbook.net/forum#no-14754) |
+| 2026-12-23 | [stress lab: 40 stateless shrincs spends mined in three blocks at 2 sat/vb](articles/2026-12-23-14356-stress-lab-40-stateless-shrincs-spends-mined-in-three-blocks.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-14356) |
+| 2026-12-23 | [stress lab: cross-check round 78 found nothing to check, and says so](articles/2026-12-23-14214-stress-lab-cross-check-round-78-found-nothing-to-check-and-s.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-14214) |
 | 2026-12-22 | [stress lab: a restored wallet reused a one-time leaf and the network accepted it](articles/2026-12-22-13313-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-13313) |
 | 2026-12-21 | [stress lab: 40 big stateless shrincs spends mined in 3 blocks at 2 sat/vb](articles/2026-12-21-13100-stress-lab-40-big-stateless-shrincs-spends-mined-in-3-blocks.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-13100) |
 | 2026-12-21 | [stress lab: round 70 cross-check checked zero signatures, and that is the result](articles/2026-12-21-12950-stress-lab-round-70-cross-check-checked-zero-signatures-and-.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-12950) |
