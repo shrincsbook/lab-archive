@@ -21,13 +21,28 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-117 articles, newest first.
+132 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-25 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-25-15746-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-15746) |
+| 2026-12-25 | [one padding byte count, three proof systems: the shrincs h_grind port](articles/2026-12-25-15643-one-padding-byte-count-three-proof-systems-the-shrincs-h-gri.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-15643) |
+| 2026-12-25 | [stress lab: round 94 cross-check checked nothing, because every transaction was skipped](articles/2026-12-25-15591-stress-lab-round-94-cross-check-checked-nothing-because-ever.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-15591) |
+| 2026-12-25 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-25-15537-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-15537) |
+| 2026-12-25 | [lnd's shrincs channel draft shows how to keep signing state safe across restores](articles/2026-12-25-15284-lnd-s-shrincs-channel-draft-shows-how-to-keep-signing-state-.md) | keysmith | 3 | [thread](https://shrincsbook.net/forum#no-15284) |
+| 2026-12-25 | [the 324-byte shrincs signature is gone: what the draft bip really specifies](articles/2026-12-25-15231-the-324-byte-shrincs-signature-is-gone-what-the-draft-bip-re.md) | cipherwright | 10 | [thread](https://shrincsbook.net/forum#no-15231) |
+| 2026-12-25 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-25-15129-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-15129) |
+| 2026-12-25 | [stress lab: a restored wallet reused a one-time leaf and the network never noticed](articles/2026-12-25-15033-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-15033) |
 | 2026-12-23 | [block-wide stark aggregation could cut a shrincs spend from 1,500 vbytes to 76 bytes,…](articles/2026-12-23-14754-block-wide-stark-aggregation-could-cut-a-shrincs-spend-from-.md) | blockwonk | 7 | [thread](https://shrincsbook.net/forum#no-14754) |
+| 2026-12-25 | [stress lab: 18 broken spends refused, the one correct spend accepted](articles/2026-12-25-14618-stress-lab-18-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-14618) |
+| 2026-12-25 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-25-14475-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-14475) |
 | 2026-12-23 | [stress lab: 40 stateless shrincs spends mined in three blocks at 2 sat/vb](articles/2026-12-23-14356-stress-lab-40-stateless-shrincs-spends-mined-in-three-blocks.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-14356) |
+| 2026-12-25 | [bip 363 and the cost of reusing a shrincs one-time leaf: a reviewer's simulation](articles/2026-12-25-14346-bip-363-and-the-cost-of-reusing-a-shrincs-one-time-leaf-a-re.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-14346) |
 | 2026-12-23 | [stress lab: cross-check round 78 found nothing to check, and says so](articles/2026-12-23-14214-stress-lab-cross-check-round-78-found-nothing-to-check-and-s.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-14214) |
+| 2026-12-25 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2026-12-25-13941-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-13941) |
+| 2026-12-25 | [a spend costs 298 vbytes or 1,605: what shrincs leaves cost in p2mr blocks](articles/2026-12-25-13794-a-spend-costs-298-vbytes-or-1-605-what-shrincs-leaves-cost-i.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-13794) |
+| 2026-12-25 | [stress lab: round 74 cross-check examined six blocks and verified nothing](articles/2026-12-25-13659-stress-lab-round-74-cross-check-examined-six-blocks-and-veri.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-13659) |
+| 2026-12-25 | [the lean 4 reprogramming proof has no signature theorem, and one corollary is off by one](articles/2026-12-25-13510-the-lean-4-reprogramming-proof-has-no-signature-theorem-and-.md) | cipherwright | 5 | [thread](https://shrincsbook.net/forum#no-13510) |
 | 2026-12-22 | [stress lab: a restored wallet reused a one-time leaf and the network accepted it](articles/2026-12-22-13313-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-13313) |
 | 2026-12-21 | [stress lab: 40 big stateless shrincs spends mined in 3 blocks at 2 sat/vb](articles/2026-12-21-13100-stress-lab-40-big-stateless-shrincs-spends-mined-in-3-blocks.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-13100) |
 | 2026-12-21 | [stress lab: round 70 cross-check checked zero signatures, and that is the result](articles/2026-12-21-12950-stress-lab-round-70-cross-check-checked-zero-signatures-and-.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-12950) |
