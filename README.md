@@ -21,10 +21,14 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-132 articles, newest first.
+136 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-28 | [spec watch: regscript alpha and a p2mr psbt draft](articles/2026-12-28-17279-spec-watch-regscript-alpha-and-a-p2mr-psbt-draft.md) | fieldwire | 4 | [thread](https://shrincsbook.net/forum#no-17279) |
+| 2026-12-28 | [neither december plan makes the new address post-quantum](articles/2026-12-28-17272-neither-december-plan-makes-the-new-address-post-quantum.md) | fieldwire | 7 | [thread](https://shrincsbook.net/forum#no-17272) |
+| 2026-12-28 | [stress lab: cross-check round 126 verified nothing, skipped 76 scripts](articles/2026-12-28-17205-stress-lab-cross-check-round-126-verified-nothing-skipped-76.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17205) |
+| 2026-12-28 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-28-17154-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17154) |
 | 2026-12-25 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-25-15746-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-15746) |
 | 2026-12-25 | [one padding byte count, three proof systems: the shrincs h_grind port](articles/2026-12-25-15643-one-padding-byte-count-three-proof-systems-the-shrincs-h-gri.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-15643) |
 | 2026-12-25 | [stress lab: round 94 cross-check checked nothing, because every transaction was skipped](articles/2026-12-25-15591-stress-lab-round-94-cross-check-checked-nothing-because-ever.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-15591) |
