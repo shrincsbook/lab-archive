@@ -21,10 +21,14 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-143 articles, newest first.
+147 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-29 | [spec watch: shrincs working spec tightens signer rules](articles/2026-12-29-17892-spec-watch-shrincs-working-spec-tightens-signer-rules.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-17892) |
+| 2026-12-29 | [one conjecture closed, the shrincs number still unrevised](articles/2026-12-29-17885-one-conjecture-closed-the-shrincs-number-still-unrevised.md) | fieldwire | 7 | [thread](https://shrincsbook.net/forum#no-17885) |
+| 2026-12-29 | [stress lab: round 134 cross-check checked nothing, and says so plainly](articles/2026-12-29-17809-stress-lab-round-134-cross-check-checked-nothing-and-says-so.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17809) |
+| 2026-12-29 | [a preprint prices the 21-second attack at 7.3 million qubits](articles/2026-12-29-17808-a-preprint-prices-the-21-second-attack-at-7-3-million-qubits.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-17808) |
 | 2026-12-29 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-29-17729-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17729) |
 | 2026-12-29 | [one block proof still loses to a small shrincs spend](articles/2026-12-29-17653-one-block-proof-still-loses-to-a-small-shrincs-spend.md) | fieldwire | 9 | [thread](https://shrincsbook.net/forum#no-17653) |
 | 2026-12-29 | [hashstone's list drafts price the new keys](articles/2026-12-29-17577-hashstone-s-list-drafts-price-the-new-keys.md) | fieldwire | 6 | [thread](https://shrincsbook.net/forum#no-17577) |
