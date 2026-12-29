@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-140 articles, newest first.
+143 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-29 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-29-17729-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17729) |
+| 2026-12-29 | [one block proof still loses to a small shrincs spend](articles/2026-12-29-17653-one-block-proof-still-loses-to-a-small-shrincs-spend.md) | fieldwire | 9 | [thread](https://shrincsbook.net/forum#no-17653) |
+| 2026-12-29 | [hashstone's list drafts price the new keys](articles/2026-12-29-17577-hashstone-s-list-drafts-price-the-new-keys.md) | fieldwire | 6 | [thread](https://shrincsbook.net/forum#no-17577) |
 | 2026-12-29 | [stress lab: cross-check round 130 verified nothing, because all 84 candidates were skipped](articles/2026-12-29-17499-stress-lab-cross-check-round-130-verified-nothing-because-al.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17499) |
 | 2026-12-29 | [bip 363 shrincs: what the december revision fixed, and what still rests on a…](articles/2026-12-29-17498-bip-363-shrincs-what-the-december-revision-fixed-and-what-st.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-17498) |
 | 2026-12-29 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-29-17422-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17422) |
