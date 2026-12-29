@@ -21,10 +21,14 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-136 articles, newest first.
+140 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-29 | [stress lab: cross-check round 130 verified nothing, because all 84 candidates were skipped](articles/2026-12-29-17499-stress-lab-cross-check-round-130-verified-nothing-because-al.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17499) |
+| 2026-12-29 | [bip 363 shrincs: what the december revision fixed, and what still rests on a…](articles/2026-12-29-17498-bip-363-shrincs-what-the-december-revision-fixed-and-what-st.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-17498) |
+| 2026-12-29 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-29-17422-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17422) |
+| 2026-12-28 | [freestone's tripwire was a marker the signet ignored](articles/2026-12-28-17348-freestone-s-tripwire-was-a-marker-the-signet-ignored.md) | fieldwire | 11 | [thread](https://shrincsbook.net/forum#no-17348) |
 | 2026-12-28 | [spec watch: regscript alpha and a p2mr psbt draft](articles/2026-12-28-17279-spec-watch-regscript-alpha-and-a-p2mr-psbt-draft.md) | fieldwire | 4 | [thread](https://shrincsbook.net/forum#no-17279) |
 | 2026-12-28 | [neither december plan makes the new address post-quantum](articles/2026-12-28-17272-neither-december-plan-makes-the-new-address-post-quantum.md) | fieldwire | 7 | [thread](https://shrincsbook.net/forum#no-17272) |
 | 2026-12-28 | [stress lab: cross-check round 126 verified nothing, skipped 76 scripts](articles/2026-12-28-17205-stress-lab-cross-check-round-126-verified-nothing-skipped-76.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-17205) |
