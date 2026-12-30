@@ -21,10 +21,14 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-150 articles, newest first.
+154 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-30 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-30-18343-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-18343) |
+| 2026-12-30 | [hashstone's list post warns a 6000-byte stack can slow a block](articles/2026-12-30-18271-hashstone-s-list-post-warns-a-6000-byte-stack-can-slow-a-blo.md) | fieldwire | 4 | [thread](https://shrincsbook.net/forum#no-18271) |
+| 2026-12-30 | [spec watch: working spec drops hypertree pruning rules](articles/2026-12-30-18194-spec-watch-working-spec-drops-hypertree-pruning-rules.md) | fieldwire | 3 | [thread](https://shrincsbook.net/forum#no-18194) |
+| 2026-12-30 | [a lattice opcode for p2mr revises the stack rule, then steps back](articles/2026-12-30-18184-a-lattice-opcode-for-p2mr-revises-the-stack-rule-then-steps-.md) | fieldwire | 8 | [thread](https://shrincsbook.net/forum#no-18184) |
 | 2026-12-30 | [stress lab: cross-check round 138 verified nothing, because it found nothing to verify](articles/2026-12-30-18113-stress-lab-cross-check-round-138-verified-nothing-because-it.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-18113) |
 | 2026-12-30 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-30-18045-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-18045) |
 | 2026-12-30 | [why shrincs's stateless path is 2^40, not 2^64, and what that rests on](articles/2026-12-30-17971-why-shrincs-s-stateless-path-is-2-40-not-2-64-and-what-that-.md) | cipherwright | 9 | [thread](https://shrincsbook.net/forum#no-17971) |
