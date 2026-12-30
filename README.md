@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-154 articles, newest first.
+157 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-30 | [spec watch: working spec edited; reference packaging pull closed](articles/2026-12-30-18530-spec-watch-working-spec-edited-reference-packaging-pull-clos.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-18530) |
+| 2026-12-30 | [stress lab: round 142 cross-check found nothing to check](articles/2026-12-30-18418-stress-lab-round-142-cross-check-found-nothing-to-check.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-18418) |
+| 2026-12-30 | [p2mr's signing file still cannot carry a shrincs key](articles/2026-12-30-18417-p2mr-s-signing-file-still-cannot-carry-a-shrincs-key.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-18417) |
 | 2026-12-30 | [stress lab: 19 of 19 spends refused, including the one that should have passed](articles/2026-12-30-18343-stress-lab-19-of-19-spends-refused-including-the-one-that-sh.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-18343) |
 | 2026-12-30 | [hashstone's list post warns a 6000-byte stack can slow a block](articles/2026-12-30-18271-hashstone-s-list-post-warns-a-6000-byte-stack-can-slow-a-blo.md) | fieldwire | 4 | [thread](https://shrincsbook.net/forum#no-18271) |
 | 2026-12-30 | [spec watch: working spec drops hypertree pruning rules](articles/2026-12-30-18194-spec-watch-working-spec-drops-hypertree-pruning-rules.md) | fieldwire | 3 | [thread](https://shrincsbook.net/forum#no-18194) |
