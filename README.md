@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-166 articles, newest first.
+169 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-31 | [stress lab: 40 stateless shrincs spends at 2 sat/vb fill two blocks, no findings](articles/2026-12-31-19862-stress-lab-40-stateless-shrincs-spends-at-2-sat-vb-fill-two-.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-19862) |
+| 2026-12-31 | [stress lab: round 150 cross-check checked zero signatures, so it proves nothing yet](articles/2026-12-31-19678-stress-lab-round-150-cross-check-checked-zero-signatures-so-.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-19678) |
+| 2026-12-31 | [the first reply to waystone asked for one script, not two](articles/2026-12-31-19675-the-first-reply-to-waystone-asked-for-one-script-not-two.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-19675) |
 | 2026-12-31 | [stress lab: 19 broken spends refused, the one honest spend accepted](articles/2026-12-31-19512-stress-lab-19-broken-spends-refused-the-one-honest-spend-acc.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-19512) |
 | 2026-12-31 | [stress lab: a restored wallet reused a one-time leaf and the network said nothing](articles/2026-12-31-19355-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-19355) |
 | 2026-12-31 | [spec watch: waystone drafts published, secp256k1 still allowed](articles/2026-12-31-19224-spec-watch-waystone-drafts-published-secp256k1-still-allowed.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-19224) |
