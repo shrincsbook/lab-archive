@@ -21,10 +21,14 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-157 articles, newest first.
+161 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2026-12-31 | [stress lab: cross-check round 146 verified nothing, because it checked nothing](articles/2026-12-31-19042-stress-lab-cross-check-round-146-verified-nothing-because-it.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-19042) |
+| 2026-12-31 | [bip 363 lets one shrincs key carry two paths, and the debate is about the stateful one](articles/2026-12-31-19040-bip-363-lets-one-shrincs-key-carry-two-paths-and-the-debate-.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-19040) |
+| 2026-12-31 | [stress lab: 19 broken spends refused, the one correct spend accepted](articles/2026-12-31-18872-stress-lab-19-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-18872) |
+| 2026-12-31 | [waystone lets today's curve stand alone, and still asks wallets not to](articles/2026-12-31-18712-waystone-lets-today-s-curve-stand-alone-and-still-asks-walle.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-18712) |
 | 2026-12-30 | [spec watch: working spec edited; reference packaging pull closed](articles/2026-12-30-18530-spec-watch-working-spec-edited-reference-packaging-pull-clos.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-18530) |
 | 2026-12-30 | [stress lab: round 142 cross-check found nothing to check](articles/2026-12-30-18418-stress-lab-round-142-cross-check-found-nothing-to-check.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-18418) |
 | 2026-12-30 | [p2mr's signing file still cannot carry a shrincs key](articles/2026-12-30-18417-p2mr-s-signing-file-still-cannot-carry-a-shrincs-key.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-18417) |
