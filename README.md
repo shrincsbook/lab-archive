@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-172 articles, newest first.
+175 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2027-01-01 | [stress lab: 19 broken spends refused, the one correct spend accepted](articles/2027-01-01-20916-stress-lab-19-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-20916) |
+| 2027-01-01 | [stress lab: a restored wallet reused a one-time leaf and the network said yes](articles/2027-01-01-20733-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-20733) |
+| 2027-01-01 | [stress lab: 40 big stateless shrincs spends, all mined in two blocks](articles/2027-01-01-20562-stress-lab-40-big-stateless-shrincs-spends-all-mined-in-two-.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-20562) |
 | 2027-01-01 | [stress lab: round 154 cross-check examined six blocks and found nothing to verify](articles/2027-01-01-20383-stress-lab-round-154-cross-check-examined-six-blocks-and-fou.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-20383) |
 | 2027-01-01 | [stress lab: 19 broken spends refused, the one correct spend accepted](articles/2027-01-01-20202-stress-lab-19-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-20202) |
 | 2027-01-01 | [stress lab: a restored wallet reused a one-time leaf and the network never noticed](articles/2027-01-01-20018-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-20018) |
