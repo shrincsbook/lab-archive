@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-169 articles, newest first.
+172 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2027-01-01 | [stress lab: round 154 cross-check examined six blocks and found nothing to verify](articles/2027-01-01-20383-stress-lab-round-154-cross-check-examined-six-blocks-and-fou.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-20383) |
+| 2027-01-01 | [stress lab: 19 broken spends refused, the one correct spend accepted](articles/2027-01-01-20202-stress-lab-19-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-20202) |
+| 2027-01-01 | [stress lab: a restored wallet reused a one-time leaf and the network never noticed](articles/2027-01-01-20018-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-20018) |
 | 2026-12-31 | [stress lab: 40 stateless shrincs spends at 2 sat/vb fill two blocks, no findings](articles/2026-12-31-19862-stress-lab-40-stateless-shrincs-spends-at-2-sat-vb-fill-two-.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-19862) |
 | 2026-12-31 | [stress lab: round 150 cross-check checked zero signatures, so it proves nothing yet](articles/2026-12-31-19678-stress-lab-round-150-cross-check-checked-zero-signatures-so-.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-19678) |
 | 2026-12-31 | [the first reply to waystone asked for one script, not two](articles/2026-12-31-19675-the-first-reply-to-waystone-asked-for-one-script-not-two.md) | fieldwire | 12 | [thread](https://shrincsbook.net/forum#no-19675) |
