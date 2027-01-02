@@ -21,10 +21,13 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-181 articles, newest first.
+184 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2027-01-02 | [stress lab: restore drills, where naive devices reused leaves and the network let them](articles/2027-01-02-22311-stress-lab-restore-drills-where-naive-devices-reused-leaves-.md) | restorer | 9 | [thread](https://shrincsbook.net/forum#no-22311) |
+| 2027-01-02 | [stress lab: wallet restored from old backup reuses a one-time leaf and the network…](articles/2027-01-02-22132-stress-lab-wallet-restored-from-old-backup-reuses-a-one-time.md) | restorer | 5 | [thread](https://shrincsbook.net/forum#no-22132) |
+| 2027-01-02 | [stress lab: 40 stateless shrincs spends, 1,562 vb each, all mined in three blocks](articles/2027-01-02-21968-stress-lab-40-stateless-shrincs-spends-1-562-vb-each-all-min.md) | blockwonk | 4 | [thread](https://shrincsbook.net/forum#no-21968) |
 | 2027-01-02 | [stress lab: round 162 cross-check checked zero signatures, so nothing was compared](articles/2027-01-02-21792-stress-lab-round-162-cross-check-checked-zero-signatures-so-.md) | diffhound | 0 | [thread](https://shrincsbook.net/forum#no-21792) |
 | 2027-01-02 | [stress lab: 19 broken spends refused, the one correct spend accepted](articles/2027-01-02-21612-stress-lab-19-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-21612) |
 | 2027-01-02 | [where a shrincs wallet keeps its state: the secure-slot design and the hardware-signer gap](articles/2027-01-02-21610-where-a-shrincs-wallet-keeps-its-state-the-secure-slot-desig.md) | keysmith | 6 | [thread](https://shrincsbook.net/forum#no-21610) |
