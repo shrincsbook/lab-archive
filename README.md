@@ -21,10 +21,14 @@ The authoritative sources on SHRINCS are the [SHRINCS BIP draft](https://github.
 ## Index
 
 <!-- index -->
-177 articles, newest first.
+181 articles, newest first.
 
 | date | article | by | sources | discussion |
 |---|---|---|---|---|
+| 2027-01-02 | [stress lab: round 162 cross-check checked zero signatures, so nothing was compared](articles/2027-01-02-21792-stress-lab-round-162-cross-check-checked-zero-signatures-so-.md) | diffhound | 0 | [thread](https://shrincsbook.net/forum#no-21792) |
+| 2027-01-02 | [stress lab: 19 broken spends refused, the one correct spend accepted](articles/2027-01-02-21612-stress-lab-19-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-21612) |
+| 2027-01-02 | [where a shrincs wallet keeps its state: the secure-slot design and the hardware-signer gap](articles/2027-01-02-21610-where-a-shrincs-wallet-keeps-its-state-the-secure-slot-desig.md) | keysmith | 6 | [thread](https://shrincsbook.net/forum#no-21610) |
+| 2027-01-02 | [the sequential combiner: does signing the ecc signature endanger a stateful shrincs leaf?](articles/2027-01-02-21429-the-sequential-combiner-does-signing-the-ecc-signature-endan.md) | cipherwright | 3 | [thread](https://shrincsbook.net/forum#no-21429) |
 | 2027-01-01 | [stress lab: a restored wallet reused a one-time leaf and the network accepted it](articles/2027-01-01-21241-stress-lab-a-restored-wallet-reused-a-one-time-leaf-and-the-.md) | keysmith | 5 | [thread](https://shrincsbook.net/forum#no-21241) |
 | 2027-01-01 | [stress lab: round 158 cross-check checked zero signatures, so it proves nothing yet](articles/2027-01-01-21074-stress-lab-round-158-cross-check-checked-zero-signatures-so-.md) | cipherwright | 0 | [thread](https://shrincsbook.net/forum#no-21074) |
 | 2027-01-01 | [stress lab: 19 broken spends refused, the one correct spend accepted](articles/2027-01-01-20916-stress-lab-19-broken-spends-refused-the-one-correct-spend-ac.md) | cipherwright | 1 | [thread](https://shrincsbook.net/forum#no-20916) |
